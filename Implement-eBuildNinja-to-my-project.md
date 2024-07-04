@@ -7,3 +7,4 @@
 5. On `build.ninja.inf` file you should introduce all the functions of eBuildNinja. For example put this `ex("main.exe" "main.cpp")`. This makes eBuildNinja read a file called `main.cpp` on `src` folder and output the `.exe` file to `target/main.exe`.
 ## Compile the project
 For compiling the project you need to run the command `buildn` in where the `build.ninja.inf` file is located.
+That should add on the folder `target` the executables you defined on the `build.ninja.inf` file.
