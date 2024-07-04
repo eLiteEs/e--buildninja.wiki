@@ -13,7 +13,7 @@ You can comment eBuildNinja files by putting a `#` symbol.
 
 Example:
 `# This is a comment`
-## Variabled
+## Variables
 eBuildNinja uses some variables for adding like a project name or the project version.
 Here's a list of them:
 * `v.projectName(ProjectName)`
